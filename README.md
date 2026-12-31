@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm a Full-Stack Developer passionate about building modern, scalable web applications and solving real-world problems.<br><br>💻 Working with React, Next.js, JavaScript, Express.js, and NestJS.<br><br>🗄️ Experienced with PostgreSQL and Prisma.<br><br>🚀 Focused on writing clean, maintainable code and building meaningful projects.<br><br>🌱 Continuously learning and improving my development skills.<br><br>🤝 Open to collaboration and new opportunities.
+I'm a Full-Stack Developer focused on building practical, reliable, and scalable web applications. I enjoy turning ideas into functional products, solving technical challenges, and creating software that delivers real value.<br><br>I believe in clean code, thoughtful architecture, and continuous learning. I'm always exploring better ways to build, improve, and deliver quality software.
 
 
 # 💻 Tech Stack:
